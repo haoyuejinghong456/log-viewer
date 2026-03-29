@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Log Viewer</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Log Viewer</h1>
+
+      <section class="card">
+        <div>后端状态：<span id="status">未知</span></div>
+        <pre id="result" class="pre"></pre>
+      </section>
+
+      <section class="card log-section">
+        <h2 class="section-title">模拟远端日志</h2>
+        <div class="log-toolbar">
+          <label for="log-select">选择文件</label>
+          <select id="log-select" disabled>
+            <option value="">加载中…</option>
+          </select>
+          <span id="log-meta" class="log-meta"></span>
+        </div>
+        <pre id="log-content" class="pre log-pre" aria-live="polite">请选择上方日志文件。</pre>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
+
